@@ -3,6 +3,7 @@
 * Developer Docs (code organisation, testing, etc)
 * Help required
 * Build, Test, & Coverage
+* Branching, merging, PRs, gitflow, semver, etc
 * Usage Guide (end-users docs)
 
 ## To do:
