@@ -2,6 +2,11 @@
 * Project Goals
 * Developer Docs (code organisation, testing, etc)
 * Help required
-* etc
+* Build, Test, & Coverage
+* Todo:
+  * Porting to Mac & Windows
+  * Improved parser (maybe reparse)
+  * Array Handling (extracting counts & looping over them maybe)
+  * 
 
 
